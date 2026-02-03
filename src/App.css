@@ -1,0 +1,128 @@
+/* ================= GLOBAL ================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at center, #1e293b, #0f172a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+/* ================= APP CONTAINER ================= */
+
+.app {
+  width: 100%;
+  max-width: 1400px;
+  text-align: center;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  background: linear-gradient(90deg, #00f5ff, #a855f7, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ================= PROFILE ================= */
+
+.profile {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.profile img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 4px solid #00f5ff;
+  box-shadow: 0 0 40px #00f5ff;
+  transition: 0.4s ease;
+}
+
+.profile img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 60px #a855f7;
+}
+
+/* ================= SECTION ================= */
+
+.section {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  padding: 60px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.2);
+  box-shadow: 0 0 60px rgba(0,255,255,0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ================= TABLE ================= */
+
+table {
+  width: 80%;
+  margin: 0 auto 40px;
+  border-collapse: collapse;
+}
+
+thead {
+  background: linear-gradient(90deg, #a855f7, #00f5ff);
+}
+
+th {
+  padding: 18px;
+  text-transform: uppercase;
+}
+
+td {
+  padding: 15px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+tbody tr:hover {
+  background: rgba(255,255,255,0.07);
+  transform: scale(1.02);
+  transition: 0.3s;
+}
+
+/* ================= BUTTON ================= */
+
+button {
+  padding: 14px 50px;
+  border-radius: 50px;
+  border: none;
+  background: linear-gradient(90deg, #00f5ff, #ec4899);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 0 30px #00f5ff;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 50px #ec4899;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+  margin-top: 40px;
+  opacity: 0.6;
+  font-size: 14px;
+}
